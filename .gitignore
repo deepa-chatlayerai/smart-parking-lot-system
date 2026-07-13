@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.js.map
+.DS_Store
+
+# Session notes and problem statement (pre-existing)
+smart-parking-lot-system-problem-statement
+10.OOPS/
+11.LLD/
+12.ParkingLot/sessionNotes.md
+12.ParkingLot/design.io
+12.ParkingLot/ParkingSpot.drawio

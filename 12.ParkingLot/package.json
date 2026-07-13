@@ -1,0 +1,20 @@
+{
+  "name": "parking-lot",
+  "version": "1.0.0",
+  "description": "Parking Lot low level design in TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "test": "vitest --run",
+    "test:watch": "vitest"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "fast-check": "^3.19.0",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0"
+  }
+}
