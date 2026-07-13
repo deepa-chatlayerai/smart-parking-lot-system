@@ -53,7 +53,7 @@ class Transaction {
   }
 
   setExitTime(time: Date): void {
-    if (time.getTime() <= this.entryTime.getTime()) {
+    if (time.getTime() < this.entryTime.getTime()) {
       throw new ValidationError("Exit time must be after entry time");
     }
     this.exitTime = time;
