@@ -30,7 +30,7 @@ Design the backend system for a smart parking lot in an urban area with multiple
 ## Project Structure
 
 ```
-12.ParkingLot/
+parking-lot-service/
 ├── src/
 │   ├── Config/              # Layout configuration and validation
 │   ├── enums/               # VehicleType, SpotStatus
@@ -89,7 +89,7 @@ Design the backend system for a smart parking lot in an urban area with multiple
 ## How to Run
 
 ```bash
-cd 12.ParkingLot
+cd parking-lot-service
 
 # Install dependencies
 npm install

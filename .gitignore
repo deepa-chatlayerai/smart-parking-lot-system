@@ -4,10 +4,8 @@ dist/
 .DS_Store
 .kiro/
 
-# Session notes and problem statement (pre-existing)
-smart-parking-lot-system-problem-statement
+# Pre-existing session notes (not part of deliverable)
 10.OOPS/
 11.LLD/
-12.ParkingLot/sessionNotes.md
-12.ParkingLot/design.io
-12.ParkingLot/ParkingSpot.drawio
+12.ParkingLot/
+smart-parking-lot-system-problem-statement
