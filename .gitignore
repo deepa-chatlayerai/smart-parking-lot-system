@@ -2,6 +2,7 @@ node_modules/
 dist/
 *.js.map
 .DS_Store
+.kiro/
 
 # Session notes and problem statement (pre-existing)
 smart-parking-lot-system-problem-statement
